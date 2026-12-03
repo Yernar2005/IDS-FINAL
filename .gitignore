@@ -7,3 +7,4 @@ __pycache__/
 models/*.joblib
 
 data/processed/packets_clean.csv
+data/processed/packets_features.csv

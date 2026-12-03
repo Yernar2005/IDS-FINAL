@@ -17,6 +17,9 @@ RAW_LOOPS = sorted(RAW.glob("MQTTEEB-D_dataset_loop_*.csv"))
 # Outputs written by notebooks (single source of truth for report + slides)
 PACKETS_RAW_CONCAT = PROC / "packets_raw_concat.csv"
 PACKETS_CLEAN = PROC / "packets_clean.csv"
+PACKETS_FEATURES = PROC / "packets_features.csv"
+CLASS_SUMMARY = PROC / "class_summary.csv"
+PIVOT_LABEL_TYPE = PROC / "pivot_label_mqtt_type.csv"
 QUALITY = PROC / "quality.csv"
 INSIGHTS = PROC / "insights.csv"
 CLASSIFICATION_METRICS = PROC / "classification_metrics.csv"

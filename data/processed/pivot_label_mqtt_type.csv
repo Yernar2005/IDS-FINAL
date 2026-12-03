@@ -1,0 +1,7 @@
+label,CONNECT,DISCONNECT,INVALID,PUBLISH
+legitimate,0.463,0.003,0.0,0.534
+bruteforce,0.494,0.007,0.0,0.499
+dos,0.466,0.0,0.0,0.534
+flood,0.32,0.0,0.049,0.631
+malformed,0.711,0.0,0.0,0.289
+slowite,0.493,0.0,0.0,0.507
