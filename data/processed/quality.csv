@@ -1,0 +1,11 @@
+metric,before,after,note
+rows,222813.0,222567.0,одна строка = один MQTT/TCP-пакет
+columns,14.0,18.0,"-tcp_time_delta; +time, iat_s, флаги"
+label_missing,246.0,0.0,удалены: target не заполняем
+full_duplicates,0.0,0.0,не найдено
+connack_unique_values,19.0,18.0,'0' и 0 объединены
+tcp_time_delta_eq_ts,1.0,,"колонка удалена, вместо неё iat_s"
+parse_error_rows,,514.0,"флаг, не удалены"
+qos_3_rows,6.0,6.0,внутри parse_error
+tcp_len_outliers_iqr,,17336.0,"флаг, не удалены"
+iat_outliers_iqr,,28704.0,"флаг, не удалены"
