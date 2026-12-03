@@ -1,0 +1,15 @@
+,dtype,n_missing,share_missing,n_unqiue,example
+loop,int64,0,0.0,4,1
+timestamp,float64,0,0.0,221724,1725851873.839303
+tcp_flags,str,0,0.0,3,0x0018
+tcp_time_delta,float64,0,0.0,221724,1725851873.839303
+tcp_len,int64,0,0.0,2001,617
+mqtt_conack_flags,object,0,0.0,19,0
+mqtt_conflag_cleansess,int64,0,0.0,2,0
+mqtt_conflags,str,0,0.0,4,0
+mqtt_dupflag,int64,0,0.0,2,0
+mqtt_hdrflags,str,0,0.0,44,0x35
+mqtt_kalive,int64,0,0.0,2,0
+mqtt_msg,int64,0,0.0,10135,37372
+mqtt_qos,int64,0,0.0,4,2
+label,str,246,0.0011,6,legitimate
