@@ -1,7 +1,8 @@
 """Run all analysis notebooks in order from the project root (Restart Kernel -> Run All equivalent).
 
 Usage (from project root):  python src/run_notebooks.py
-Requires: jupyter (nbconvert). Executes in place so outputs are saved inside the notebooks.
+Requires: jupyter (nbconvert). Executes in place so outputs are saved inside the notebooks,
+then rebuilds reports/summary.md from data/processed/*.csv.
 """
 
 from __future__ import annotations
@@ -32,6 +33,7 @@ def main() -> None:
              "--execute", "--inplace", str(nb)],
             check=True, cwd=ROOT / "notebooks",
         )
+    subprocess.run([sys.executable, str(ROOT / "src" / "make_summary.py")], check=True, cwd=ROOT)
     print("done")
 
 
