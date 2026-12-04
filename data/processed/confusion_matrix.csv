@@ -1,0 +1,7 @@
+,legitimate,bruteforce,dos,flood,malformed,slowite
+legitimate,3879,588,26,16,1808,82
+bruteforce,3315,7790,99,1,33,15
+dos,134,27,11533,45,474,3249
+flood,30,1,1,3288,8,11
+malformed,42,14,3910,32,33321,3859
+slowite,128,0,688,39,380,6090
